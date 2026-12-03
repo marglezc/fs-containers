@@ -1,0 +1,10 @@
+$ docker container run -it ubuntu bash
+root@b2ff1b39dd31:/# mkdir -p /usr/src/app
+root@b2ff1b39dd31:/# touch /usr/src/app/index.js
+root@b2ff1b39dd31:/# ls -la /usr/src/app
+total 8
+drwxr-xr-x 2 root root 4096 Dec  3 04:11 .
+drwxr-xr-x 1 root root 4096 Dec  3 04:11 ..
+-rw-r--r-- 1 root root    0 Dec  3 04:11 index.js
+root@b2ff1b39dd31:/# exit
+exit
